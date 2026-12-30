@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.mllm binary
+*.npz binary
