@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        cc: [gcc, clang]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+
+      - name: Build the C runtime
+        run: make -C c CC=${{ matrix.cc }}
+
+      - name: Generate text
+        run: ./c/micro_llm generate models/model_int8.mllm -p "Once upon a time" -n 60 -t 0
+
+      - name: Tests (C bit-exact vs NumPy reference, tokenizer, KV cache, bad files)
+        env:
+          CC: ${{ matrix.cc }}
+        run: pytest -q

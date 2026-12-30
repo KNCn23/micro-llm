@@ -1,0 +1,63 @@
+Config(vocab=1024, dim=128, n_layers=4, n_heads=4, hidden=512, ctx=128) params=935,040
+step     1  loss 6.955  lr 1.00e-05       1 s
+step   100  loss 4.450  lr 1.00e-03      96 s
+step   200  loss 3.633  lr 2.00e-03     192 s
+step   300  loss 3.227  lr 2.00e-03     287 s
+step   400  loss 3.038  lr 1.99e-03     382 s
+step   500  loss 2.883  lr 1.99e-03     476 s  held-out 2.960
+step   600  loss 2.710  lr 1.98e-03     573 s
+step   700  loss 2.615  lr 1.97e-03     668 s
+step   800  loss 2.572  lr 1.95e-03     763 s
+step   900  loss 2.467  lr 1.94e-03     857 s
+step  1000  loss 2.573  lr 1.92e-03     951 s  held-out 2.552
+step  1100  loss 2.547  lr 1.90e-03    1048 s
+step  1200  loss 2.334  lr 1.87e-03    1141 s
+step  1300  loss 2.298  lr 1.84e-03    1235 s
+step  1400  loss 2.260  lr 1.82e-03    1330 s
+step  1500  loss 2.176  lr 1.79e-03    1435 s  held-out 2.355
+step  1600  loss 2.155  lr 1.75e-03    1531 s
+step  1700  loss 2.203  lr 1.72e-03    1631 s
+step  1800  loss 2.161  lr 1.68e-03    1739 s
+step  1900  loss 2.177  lr 1.64e-03    1872 s
+step  2000  loss 2.091  lr 1.61e-03    1966 s  held-out 2.242
+step  2100  loss 2.165  lr 1.56e-03    2061 s
+step  2200  loss 2.201  lr 1.52e-03    2153 s
+step  2300  loss 2.193  lr 1.48e-03    2247 s
+step  2400  loss 2.061  lr 1.43e-03    2339 s
+step  2500  loss 2.030  lr 1.39e-03    2432 s  held-out 2.165
+step  2600  loss 1.911  lr 1.34e-03    2526 s
+step  2700  loss 2.060  lr 1.29e-03    2619 s
+step  2800  loss 2.119  lr 1.25e-03    2712 s
+step  2900  loss 1.969  lr 1.20e-03    2804 s
+step  3000  loss 2.045  lr 1.15e-03    2897 s  held-out 2.110
+step  3100  loss 1.933  lr 1.10e-03    2991 s
+step  3200  loss 1.971  lr 1.05e-03    3084 s
+step  3300  loss 2.051  lr 1.00e-03    3177 s
+step  3400  loss 1.941  lr 9.54e-04    3270 s
+step  3500  loss 1.906  lr 9.07e-04    3362 s  held-out 2.049
+step  3600  loss 2.020  lr 8.59e-04    3457 s
+step  3700  loss 1.927  lr 8.13e-04    3550 s
+step  3800  loss 2.069  lr 7.67e-04    3643 s
+step  3900  loss 1.952  lr 7.22e-04    3736 s
+step  4000  loss 1.905  lr 6.78e-04    3829 s  held-out 2.004
+step  4100  loss 2.050  lr 6.36e-04    3924 s
+step  4200  loss 2.035  lr 5.95e-04    4017 s
+step  4300  loss 1.931  lr 5.55e-04    4110 s
+step  4400  loss 1.822  lr 5.17e-04    4203 s
+step  4500  loss 1.782  lr 4.81e-04    4296 s  held-out 1.964
+step  4600  loss 1.800  lr 4.47e-04    4391 s
+step  4700  loss 1.812  lr 4.14e-04    4484 s
+step  4800  loss 1.834  lr 3.84e-04    4576 s
+step  4900  loss 1.816  lr 3.55e-04    4668 s
+step  5000  loss 1.827  lr 3.29e-04    4762 s  held-out 1.931
+step  5100  loss 1.848  lr 3.05e-04    4856 s
+step  5200  loss 1.951  lr 2.83e-04    4949 s
+step  5300  loss 1.914  lr 2.64e-04    5041 s
+step  5400  loss 1.756  lr 2.47e-04    5134 s
+step  5500  loss 1.915  lr 2.33e-04    5227 s  held-out 1.910
+step  5600  loss 1.830  lr 2.21e-04    5322 s
+step  5700  loss 1.791  lr 2.12e-04    5415 s
+step  5800  loss 1.818  lr 2.05e-04    5508 s
+step  5900  loss 1.834  lr 2.01e-04    5601 s
+step  6000  loss 1.742  lr 2.00e-04    5696 s  held-out 1.903
+final held-out loss 1.903

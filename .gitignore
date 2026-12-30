@@ -1,0 +1,10 @@
+data/
+models/*.npz
+__pycache__/
+*.pyc
+.pytest_cache/
+c/micro_llm
+c/*.exe
+c/*.pdb
+c/*.obj
+c/*.lib
